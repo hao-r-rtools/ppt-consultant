@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.ppt-work/
+.env
+.ppt-consultant-memory.json
+/assets/style-preview/
+/assets/template-library/
+*.pptx
+*.pptm
+*.potx
+*.potm
+*.pdf

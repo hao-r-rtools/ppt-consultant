@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 顾问"
+  short_description: "从本机科研模板制作可编辑 PPT，文献分享附原文全文 PDF"
+  default_prompt: "使用 $ppt-consultant，按本机收藏模板制作可编辑的文献分享 PPT，并保留原文全文 PDF。"

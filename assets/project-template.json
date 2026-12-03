@@ -1,0 +1,76 @@
+{
+  "schema_version": 2,
+  "project_name": null,
+  "preset": null,
+  "workflow_mode": "standard",
+  "stage": "style",
+  "brief": {
+    "style": null,
+    "topic": null,
+    "source_files": [],
+    "audience": null,
+    "purpose": null,
+    "talk_minutes": null,
+    "qa_minutes": null,
+    "page_count": null,
+    "must_include": [],
+    "exclude": [],
+    "language": null,
+    "aspect_ratio": null,
+    "target_application": "WPS",
+    "template": null,
+    "deadline": null,
+    "typography": {
+      "ea_font": null,
+      "latin_font": "Arial"
+    },
+    "animations": "none",
+    "editable": {
+      "text": true,
+      "pictures_replaceable": true,
+      "shapes": true,
+      "chart_data_if_available": true
+    },
+    "paid_third_party_services": false,
+    "template_library": null,
+    "template_id": null,
+    "template_source_sha256": null,
+    "template_page_map": []
+  },
+  "versions": {
+    "brief": 1,
+    "outline": 1,
+    "sample": 1,
+    "deck": 1
+  },
+  "approvals": {
+    "brief": null,
+    "outline": null,
+    "sample": null,
+    "final": null
+  },
+  "pending_question": null,
+  "answers": [],
+  "explicit_waivers": [],
+  "outline": [],
+  "backend": null,
+  "delivery": {
+    "mode": "pptx_only",
+    "final_pptx": null,
+    "source_paper_pdf": null,
+    "required_companion_files": [],
+    "require_author_conclusion_before_end": false,
+    "working_directory": null,
+    "cleanup_generated_files_after_checks": true,
+    "explicitly_requested_attachments": []
+  },
+  "deliverables": [],
+  "checks": {
+    "structure": "pending",
+    "visual": "pending",
+    "delivery_bundle": "pending",
+    "target_application": "pending",
+    "wps_live_check": "pending",
+    "dual_screen_rehearsal": "optional"
+  }
+}
