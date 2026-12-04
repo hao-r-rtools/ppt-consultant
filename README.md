@@ -16,11 +16,11 @@ git push -u origin main
 
 ## 在 Linux 服务器安装
 
-准备 Git、Python 3.10 及以上版本、已登录的 Codex CLI 和仓库的读取权限。预览用 LibreOffice 和模板需要的字体。把 PPT 模板放到你指定的目录，下面用 `~/ppt-templates` 举例。
+准备 Git、Python 3.10 及以上版本和已登录的 Codex CLI。这个公开仓库可以通过 HTTPS 直接克隆。预览用 LibreOffice 和模板需要的字体。把 PPT 模板放到你指定的目录，下面用 `~/ppt-templates` 举例。
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
-git clone "git@github.com:YOUR-USER/ppt-consultant.git" "$HOME/.agents/skills/ppt-consultant"
+git clone "https://github.com/hao-r-rtools/ppt-consultant.git" "$HOME/.agents/skills/ppt-consultant"
 cd "$HOME/.agents/skills/ppt-consultant"
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
